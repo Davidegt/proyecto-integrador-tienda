@@ -1,0 +1,15 @@
+# Archivos compilados
+*.class
+out/
+bin/
+
+# Dependencias descargadas (el README dice dónde bajarlas)
+lib/
+*.jar
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
